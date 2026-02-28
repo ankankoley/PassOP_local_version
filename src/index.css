@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+
+
+
+ 
+@utility  mycontanair {
+padding-inline: calc(var(--spacing) * 40) ;
+ padding-block: calc(var(--spacing) * 16);
+ margin-inline: auto;
+
+}
